@@ -1,0 +1,22 @@
+# Your code below: 
+#cusomers first names
+first_names = ["Ainsley", "Ben", "Chani", "Depak"]
+
+#customers preferred sizes
+preferred_size = ["Small", "Large", "Medium"]
+#addition of a missing size
+preferred_size.append("Medium")
+print(preferred_size)
+
+#two-dimensional list of the customers with their preferred sizes and the shipping method of their goods 
+customer_data = [["Ainsley", "Small", True], ["Ben", "Large", False], ["Chani", "Medium", True], ["Depak", "Medium", False]]
+
+#to modify the 2d list
+customer_data[2][2] = False
+customer_data[1].remove(False)
+print(customer_data)
+
+#adding another 2D list to a 2D list
+customer_data_final = customer_data + [["Amit", "Large", True], ["Karim", "X-Large", False]]
+print(customer_data_final)
+
